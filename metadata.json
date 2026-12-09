@@ -1,0 +1,6 @@
+{
+  "name": "Jyotish Abhyasa",
+  "description": "Interactive Vedic Astrology (Jyotish) study companion that syncs live with your Google Doc class notes, supports Sanskrit/Indian and English names and Graha abbreviations, offers one-by-one practice, full scored tests, and Rashi drag-and-drop matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
